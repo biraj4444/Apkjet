@@ -1,0 +1,6 @@
+{
+  "name": "APKJet",
+  "description": "Build. Install. Test. Android application build, ZIP diff review, GitHub Actions SDK 36 remote builder, and APK installation workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="apkjet_bg_primary">#FF212121</color>
+    <color name="apkjet_bg_secondary">#FF303030</color>
+    <color name="apkjet_bg_input">#FF2F2F2F</color>
+    <color name="apkjet_border">#FF424242</color>
+    <color name="apkjet_text_primary">#FFF5F5F5</color>
+    <color name="apkjet_text_secondary">#FFB4B4B4</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
